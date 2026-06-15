@@ -11,6 +11,8 @@ export default function Login() {
     const enteredPassword = password.current.value;
 
     console.log(enteredEmail, enteredPassword);
+
+    event.target.reset();
   }
 
   return (
